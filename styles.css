@@ -92,9 +92,22 @@ p {
 
 .brand {
   display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.2rem;
+}
+
+.brand img {
+  width: 58px;
+  height: 40px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 10px rgba(239, 41, 53, 0.18));
+}
+
+.brand > span {
+  display: inline-flex;
   flex-direction: column;
   gap: 1px;
-  font-size: 1.2rem;
 }
 
 .brand strong {
@@ -237,8 +250,15 @@ p {
 .hero-content {
   position: relative;
   z-index: 4;
-  width: min(100%, 1080px);
+  width: min(100%, 1120px);
   text-align: center;
+}
+
+.hero-logo {
+  width: min(82vw, 620px);
+  margin: 0 auto 18px;
+  object-fit: contain;
+  filter: drop-shadow(0 20px 55px rgba(0,0,0,0.72)) drop-shadow(0 0 22px rgba(239,41,53,0.18));
 }
 
 .eyebrow {
@@ -255,7 +275,7 @@ p {
 }
 
 .hero h1 {
-  font-size: clamp(3.4rem, 7.6vw, 7.8rem);
+  font-size: clamp(2.7rem, 6.6vw, 6.8rem);
   text-shadow: 0 0 30px rgba(0,0,0,0.85);
   animation: titleWipe 900ms ease both;
 }
@@ -430,6 +450,13 @@ p {
   grid-template-columns: minmax(0, 0.95fr) minmax(320px, 1.05fr);
   gap: clamp(28px, 6vw, 78px);
   align-items: center;
+}
+
+.section-logo-mark {
+  width: min(100%, 330px);
+  margin-bottom: 26px;
+  opacity: 0.92;
+  filter: drop-shadow(0 18px 42px rgba(0,0,0,0.56));
 }
 
 .score-card {
@@ -684,6 +711,19 @@ p {
     #050505;
 }
 
+.protocol-logo,
+.story-logo {
+  width: min(100%, 420px);
+  margin: 0 auto 26px;
+  object-fit: contain;
+  filter: drop-shadow(0 16px 42px rgba(0,0,0,0.55));
+}
+
+.story-logo {
+  width: min(100%, 360px);
+  opacity: 0.86;
+}
+
 .evidence-locker {
   background:
     linear-gradient(90deg, rgba(255,255,255,0.025), transparent 40%),
@@ -919,6 +959,19 @@ cite span {
   background: var(--panel);
 }
 
+.footer-logo {
+  display: block;
+  width: min(100%, 260px);
+  margin-bottom: 16px;
+}
+
+.footer-logo img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 14px 28px rgba(0,0,0,0.45));
+}
+
 .footer-grid {
   display: grid;
   grid-template-columns: 1.4fr 1fr 1fr;
@@ -1006,7 +1059,21 @@ cite span {
   }
 
   .hero h1 {
-    font-size: clamp(2.7rem, 14vw, 4rem);
+    font-size: clamp(2.2rem, 12vw, 3.6rem);
+  }
+
+  .hero-logo {
+    width: min(96vw, 430px);
+    margin-bottom: 12px;
+  }
+
+  .brand img {
+    width: 48px;
+    height: 34px;
+  }
+
+  .brand > span {
+    display: none;
   }
 
   .hero-actions,
